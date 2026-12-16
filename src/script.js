@@ -12,7 +12,7 @@ let tab;
 const renderCard = (data) => {
   cardWrapper.innerHTML = data
     .map((item) => {
-      return `<div class="border dark:border-neutrall-300 bg-white dark:bg-neutrall-800 dark:text-white p-3 rounded-xl">
+      return `<div class="flex flex-col border dark:border-neutrall-300 bg-white dark:bg-neutrall-800 dark:text-white p-3 rounded-xl">
           <div class="flex space-x-3">
             <img src=${item.logo} alt="logo" />
             <div class="flex flex-col">
@@ -24,7 +24,7 @@ const renderCard = (data) => {
               </p>
             </div>
           </div>
-          <div class="mt-5 flex justify-between">
+          <div class="mt-auto pt-5 flex items-center justify-between">
             <button class="border px-3 py-1 rounded-3xl remove hover:bg-redd-500 hover:text-neutrall-0" data-name="${
               item.name
             }">Remove</button>
@@ -44,8 +44,6 @@ const renderCard = (data) => {
     })
     .join("");
 };
-
-
 
 // Initial render
 renderCard(data);
@@ -88,7 +86,6 @@ cardWrapper.addEventListener("change", (e) => {
   preserveTab();
 });
 
-
 const preserveTab = () => {
   switch (tab) {
     case "all":
@@ -108,16 +105,15 @@ const preserveTab = () => {
   }
 };
 
-
-if (localStorage.theme === 'dark') {
-  html.classList.add('dark')
+if (localStorage.theme === "dark") {
+  html.classList.add("dark");
 }
 
-toggleBtn.addEventListener('click', () => {
-  html.classList.toggle("dark")
-  if (html.classList.contains('dark')) {
-    localStorage.setItem('theme', 'dark')
+toggleBtn.addEventListener("click", () => {
+  html.classList.toggle("dark");
+  if (html.classList.contains("dark")) {
+    localStorage.setItem("theme", "dark");
   } else {
-    localStorage.setItem('theme', 'light')
+    localStorage.setItem("theme", "light");
   }
-})
+});
