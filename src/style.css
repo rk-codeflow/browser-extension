@@ -1903,9 +1903,19 @@ video {
   background-color: hsl(0 0% 78% / 0.5);
 }
 
+.bg-redd-400 {
+  --tw-bg-opacity: 1;
+  background-color: hsl(3 86% 64% / var(--tw-bg-opacity, 1));
+}
+
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-redd-500 {
+  --tw-bg-opacity: 1;
+  background-color: hsl(3 71% 56% / var(--tw-bg-opacity, 1));
 }
 
 .bg-light {
@@ -2226,6 +2236,11 @@ video {
 .text-white {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.text-red-600 {
+  --tw-text-opacity: 1;
+  color: rgb(220 38 38 / var(--tw-text-opacity, 1));
 }
 
 .underline {
@@ -2801,11 +2816,6 @@ body {
 .dark\:bg-neutrall-600:where(.dark, .dark *) {
   --tw-bg-opacity: 1;
   background-color: hsl(226 11% 37% / var(--tw-bg-opacity, 1));
-}
-
-.dark\:bg-neutrall-700:where(.dark, .dark *) {
-  --tw-bg-opacity: 1;
-  background-color: hsl(225 23% 24% / var(--tw-bg-opacity, 1));
 }
 
 .dark\:bg-neutrall-800:where(.dark, .dark *) {

@@ -7,7 +7,17 @@ const inActiveBtn = document.querySelector(".inactive");
 const toggleBtn = document.querySelector(".toggle-icon");
 const html = document.documentElement;
 
-let tab;
+let tab = "all";
+
+const updateFilterButtons = () => {
+  [allBtn, activeBtn, inActiveBtn].forEach((button) => {
+    const selected = button.dataset.tab === tab;
+    button.classList.toggle("bg-redd-500", selected);
+    button.classList.toggle("text-white", selected);
+    button.classList.toggle("bg-white", !selected);
+    button.classList.toggle("text-black", !selected);
+  });
+};
 
 const renderCard = (data) => {
   cardWrapper.innerHTML = data
@@ -47,19 +57,23 @@ const renderCard = (data) => {
 
 // Initial render
 renderCard(data);
+updateFilterButtons();
 
 allBtn.addEventListener("click", () => {
   tab = "all";
+  updateFilterButtons();
   renderCard(data);
 });
 
 activeBtn.addEventListener("click", () => {
   tab = "active";
+  updateFilterButtons();
   renderCard(data.filter((item) => item.isActive));
 });
 
 inActiveBtn.addEventListener("click", () => {
   tab = "inactive";
+  updateFilterButtons();
   renderCard(data.filter((item) => !item.isActive));
 });
 
