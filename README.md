@@ -11,8 +11,6 @@ This is a solution to the [Browser extensions manager UI challenge on Frontend M
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
@@ -34,13 +32,13 @@ Extension status changes and removals are stored in memory and reset when the pa
 
 ### Screenshot
 
-**Placeholder:** Add a screenshot of the completed interface as `screenshot.jpg` in the project root, then replace this paragraph with `![Browser extensions manager screenshot](./screenshot.jpg)`.
+![screenshot1](./assets/images/screenshot1.png)
+![screenshot2](./assets/images/screenshot2.png)
 
 ### Links
 
 - Repository URL: [Browser extension manager on GitHub](https://github.com/rk-codeflow/browser-extension)
-- Solution URL: [Placeholder — replace with your Frontend Mentor submission](https://example.com/solution)
-- Live Site URL: [Placeholder — replace with your deployed site](https://example.com/browser-extension)
+- Live Site URL: [Browser extension manager](https://fem-browser-extension.netlify.app/)
 
 ## My process
 
@@ -49,7 +47,7 @@ The interface is structured in `index.html`, styled with Tailwind utility classe
 ### Built with
 
 - HTML5 markup.
-- Tailwind CSS 3.4 with a custom color palette and light/dark gradients.
+- Tailwind CSS.
 - CSS Grid for the responsive extension list.
 - Vanilla JavaScript
 - `localStorage` for theme persistence.
