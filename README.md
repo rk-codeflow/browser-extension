@@ -58,9 +58,6 @@ To work on the styles locally, run `npm install`, then `npm run dev`. This watch
 
 - Name — Raj Kiran Chaudhary.
 - GitHub — [@rk-codeflow](https://github.com/rk-codeflow).
-- Website — [Placeholder — add your personal website](https://example.com/portfolio).
-- Frontend Mentor — [Placeholder — replace yourusername](https://www.frontendmentor.io/profile/yourusername).
-- Twitter — [Placeholder — replace yourusername](https://www.twitter.com/yourusername).
 
 ## Acknowledgments
 
